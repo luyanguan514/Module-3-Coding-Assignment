@@ -97,6 +97,18 @@ h1, h2, h3, h4 {
   background-color: #e7d9cb;
   color: #8b5e34;
 }
+.navbar-collapse .navbar-nav > li > a:hover,
+.navbar-collapse .navbar-nav > li > a:focus {
+  background-color: #e7d9cb;
+  color: #8b5e34;
+}
+
+/* Hide the dropdown menu above mobile, regardless of collapse state */
+@media (min-width: 768px) {
+  .navbar-collapse {
+    display: none !important;
+  }
+}
 
 /* ============================================================
    3. PAGE HEADING
