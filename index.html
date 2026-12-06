@@ -1,1 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Food, LLC — Our Menu</title>
 
+  <!-- Bootstrap 3.3.7 CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- Fonts + icons -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600&family=Inter:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Your CSS (must come after Bootstrap) -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR (scrolls away, not fixed) ===== -->
+  <nav class="navbar navbar-default">
+    <div class="container-fluid">
+      <div class="navbar-header">
+        <a class="navbar-brand" href="#">Food, LLC</a>
+
+        <!-- Hamburger: visible on xs only -->
+        <button type="button" class="navbar-toggle collapsed visible-xs"
+                data-toggle="collapse" data-target="#nav-menu"
+                aria-expanded="false" aria-controls="nav-menu">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+      </div>
+
+      <!-- Dropdown: xs only, full width, distinct bg. Exactly 3 items. -->
+      <div class="collapse navbar-collapse visible-xs" id="nav-menu">
+        <ul class="nav navbar-nav">
+          <li><a href="#chicken">Chicken</a></li>
+          <li><a href="#beef">Beef</a></li>
+          <li><a href="#sushi">Sushi</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HEADING (Bootstrap text-center) ===== -->
+  <h1 class="text-center our-menu-heading">Our Menu</h1>
+
+  <!-- ===== LAYOUT: TOC sidebar (sm/md) + tall section ===== -->
+  <div class="container">
+    <div class="row">
+
+      <!-- TOC: hidden on mobile, sticky sidebar on sm/md -->
+      <aside class="col-sm-3 hidden-xs">
+        <nav class="toc" aria-label="Table of contents">
+          <h2><i class="fas fa-list-ul"></i> Table of Contents</h2>
+
+          <div class="toc-groups">
+
+            <!-- CHICKEN -->
+            <details class="toc-group">
+              <summary class="toc-region">Chicken</summary>
+              <ul>
+                <li><a href="#northern-smoked-chicken">Northern Smoked Chicken</a></li>
+                <li><a href="#triple-layered-consomme">Triple-Layered Consommé</a></li>
+                <li><a href="#tandoori-roast-chicken">Tandoori Roast Chicken</a></li>
+                <li><a href="#surf-turf-and-perch">Surf, Turf, and Perch</a></li>
+                <li><a href="#snezhnaya-shashliks">Snezhnaya Shashliks</a></li>
+              </ul>
+            </details>
+
+            <!-- BEEF -->
+            <details class="toc-group">
+              <summary class="toc-region">Beef</summary>
+              <ul>
+                <li><a href="#pile-em-up">Pile 'Em Up</a></li>
+                <li><a href="#moon-pie">Moon Pie</a></li>
+                <li><a href="#noodles-with-mountain-delicacies">Noodles with Mountain Delicacies</a></li>
+                <li><a href="#zhongyuan-chop-suey">Zhongyuan Chop Suey</a></li>
+                <li><a href="#biryani">Biryani</a></li>
+                <li><a href="#blazed-meat-stew">Blazed Meat Stew</a></li>
+                <li><a href="#bbq-beef-heart-skewers">BBQ Beef Heart Skewers</a></li>
+                <li><a href="#surf-turf-and-perch-beef">Surf, Turf, and Perch</a></li>
+                <li><a href="#snezhnaya-shashliks-beef">Snezhnaya Shashliks</a></li>
+              </ul>
+            </details>
+
+            <!-- SUSHI -->
+            <details class="toc-group">
+              <summary class="toc-region">Sushi</summary>
+              <ul>
+                <li><a href="#adeptus-temptation">Adeptus' Temptation</a></li>
+                <li><a href="#radish-and-fish-stew">Radish and Fish Stew</a></li>
+                <li><a href="#sangayaki">Sangayaki</a></li>
+                <li><a href="#surf-turf-and-perch-sushi">Surf, Turf, and Perch</a></li>
+                <li><a href="#snowball-blooms-atop-snowfields">Snowball Blooms Atop Snowfields</a></li>
+                <li><a href="#solyanka">Solyanka</a></li>
+              </ul>
+            </details>
+
+            <!-- VEGETARIAN -->
+            <details class="toc-group">
+              <summary class="toc-region">Vegetarian &amp; Plant-Based</summary>
+              <ul>
+                <li><a href="#barbatos-ratatouille">Barbatos Ratatouille</a></li>
+                <li><a href="#wakatakeni">Wakatakeni</a></li>
+                <li><a href="#five-pickled-treasures">Five Pickled Treasures</a></li>
+                <li><a href="#aaru-mixed-rice">Aaru Mixed Rice</a></li>
+                <li><a href="#selva-salad">Selva Salad</a></li>
+                <li><a href="#fontinalia-mousse">Fontinalia Mousse</a></li>
+                <li><a href="#fontainian-foie-gras">Fontainian Foie Gras</a></li>
+                <li><a href="#rainbow-macarons">Rainbow Macarons</a></li>
+                <li><a href="#fruity-trio">Fruity Trio</a></li>
+                <li><a href="#xocoatl">Xocoatl</a></li>
+                <li><a href="#nod-krai-hot-dog">Nod-Krai Hot Dog</a></li>
+                <li><a href="#borderland-crispbread">Borderland Crispbread</a></li>
+                <li><a href="#lakkaberry-pie">Lakkaberry Pie</a></li>
+                <li><a href="#roulette-special">Roulette Special</a></li>
+                <li><a href="#snowrealm-okroshkas">Snowrealm Okroshkas</a></li>
+              </ul>
+            </details>
+
+          </div>
+        </nav>
+      </aside>
+
+      <!-- TALL SECTION: col-xs-12, 1000px, distinct bg, in container -->
+      <main class="col-xs-12 col-sm-9">
+        <div class="tall-section">
+
+          <!-- ===== CHICKEN ===== -->
+          <section id="chicken">
+            <h2 class="category-heading">Chicken</h2>
+
+            <article id="northern-smoked-chicken" class="recipe-card">
+              <h3>Northern Smoked Chicken</h3>
+              <p><strong>Region:</strong> Mondstadt</p>
+              <p><strong>Effect:</strong> Restores 40–60 Stamina with a 300s cooldown.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Smoked Fowl ×1</li><li>Cabbage ×1</li><li>Onion ×1</li></ul>
+            </article>
+
+            <article id="triple-layered-consomme" class="recipe-card">
+              <h3>Triple-Layered Consommé</h3>
+              <p><strong>Region:</strong> Liyue</p>
+              <p><strong>Effect:</strong> Increases all party members' Shield Strength by 20–30%.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Ham ×2</li><li>Fowl ×2</li><li>Bamboo Shoot ×1</li><li>Mushroom ×1</li></ul>
+            </article>
+
+            <article id="tandoori-roast-chicken" class="recipe-card">
+              <h3>Tandoori Roast Chicken</h3>
+              <p><strong>Region:</strong> Sumeru</p>
+              <p><strong>Effect:</strong> Increases the party's ATK by 224–320 and CRIT Rate by 6–10% for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Fowl ×3</li><li>Rukkhashava Mushrooms ×2</li><li>Padisarah ×1</li><li>Spice ×1</li></ul>
+            </article>
+
+            <article id="surf-turf-and-perch" class="recipe-card">
+              <h3>Surf, Turf, and Perch</h3>
+              <p><em>(also listed under Beef and Sushi)</em></p>
+              <p><strong>Region:</strong> Natlan</p>
+              <p><strong>Effect:</strong> Decreases Stamina depleted by gliding and sprinting for all party members by 15–25% for 900s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Raw Meat ×2</li><li>Fowl ×2</li><li>Fish ×2</li><li>Grainfruit ×2</li></ul>
+            </article>
+
+            <article id="snezhnaya-shashliks" class="recipe-card">
+              <h3>Snezhnaya Shashliks</h3>
+              <p><em>(also listed under Beef)</em></p>
+              <p><strong>Region:</strong> Snezhnaya</p>
+              <p><strong>Effect:</strong> Decreases climbing and sprinting Stamina consumption by 15–25% for 900s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Raw Meat ×3</li><li>Fowl ×3</li><li>Rimecurrant ×1</li><li>Red Beet ×1</li></ul>
+            </article>
+          </section>
+
+          <!-- ===== BEEF ===== -->
+          <section id="beef">
+            <h2 class="category-heading">Beef</h2>
+
+            <article id="pile-em-up" class="recipe-card">
+              <h3>Pile 'Em Up</h3>
+              <p><strong>Region:</strong> Mondstadt</p>
+              <p><strong>Effect:</strong> Increases all party members' CRIT Rate by 10–20% for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Raw Meat ×3</li><li>Potato ×3</li><li>Small Lamp Grass ×1</li><li>Cheese ×1</li></ul>
+            </article>
+
+            <article id="moon-pie" class="recipe-card">
+              <h3>Moon Pie</h3>
+              <p><strong>Region:</strong> Mondstadt</p>
+              <p><strong>Effect:</strong> Increases Shield Strength by 25–35% and DEF by 165–235 for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Raw Meat ×4</li><li>Bird Egg ×4</li><li>Butter ×3</li><li>Flour ×2</li></ul>
+            </article>
+
+            <article id="noodles-with-mountain-delicacies" class="recipe-card">
+              <h3>Noodles with Mountain Delicacies</h3>
+              <p><strong>Region:</strong> Liyue</p>
+              <p><strong>Effect:</strong> Restores 40–60 Stamina with a 300s cooldown.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Mushroom ×3</li><li>Raw Meat ×2</li><li>Flour ×2</li></ul>
+            </article>
+
+            <article id="zhongyuan-chop-suey" class="recipe-card">
+              <h3>Zhongyuan Chop Suey</h3>
+              <p><strong>Region:</strong> Liyue</p>
+              <p><strong>Effect:</strong> Decreases climbing and sprinting Stamina for all party members by 15–25% for 900s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Raw Meat ×3</li><li>Fish ×3</li><li>Flour ×3</li><li>Salt ×2</li></ul>
+            </article>
+
+            <article id="biryani" class="recipe-card">
+              <h3>Biryani</h3>
+              <p><strong>Region:</strong> Sumeru</p>
+              <p><strong>Effect:</strong> Increases DEF by 215–308 and healing effects by 6–10% for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Rice ×4</li><li>Raw Meat ×3</li><li>Spice ×2</li><li>Padisarah ×1</li></ul>
+            </article>
+
+            <article id="blazed-meat-stew" class="recipe-card">
+              <h3>Blazed Meat Stew</h3>
+              <p><strong>Region:</strong> Natlan</p>
+              <p><strong>Effect:</strong> Increases all party members' CRIT Rate by 10–20% for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Raw Meat ×4</li><li>Glabrous Beans ×3</li><li>Tomato ×3</li><li>Onion ×2</li></ul>
+            </article>
+
+            <article id="bbq-beef-heart-skewers" class="recipe-card">
+              <h3>BBQ Beef Heart Skewers</h3>
+              <p><strong>Region:</strong> Natlan</p>
+              <p><strong>Effect:</strong> Restores 40–60 Stamina with a 300s cooldown.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Raw Meat ×2</li><li>Potato ×2</li><li>Grainfruit ×1</li></ul>
+            </article>
+
+            <article id="surf-turf-and-perch-beef" class="recipe-card">
+              <h3>Surf, Turf, and Perch</h3>
+              <p><em>(also listed under Chicken and Sushi)</em></p>
+              <p><strong>Region:</strong> Natlan</p>
+              <h4>Ingredients</h4>
+              <ul><li>Raw Meat ×2</li><li>Fowl ×2</li><li>Fish ×2</li><li>Grainfruit ×2</li></ul>
+            </article>
+
+            <article id="snezhnaya-shashliks-beef" class="recipe-card">
+              <h3>Snezhnaya Shashliks</h3>
+              <p><em>(also listed under Chicken)</em></p>
+              <p><strong>Region:</strong> Snezhnaya</p>
+              <h4>Ingredients</h4>
+              <ul><li>Raw Meat ×3</li><li>Fowl ×3</li><li>Rimecurrant ×1</li><li>Red Beet ×1</li></ul>
+            </article>
+          </section>
+
+          <!-- ===== SUSHI ===== -->
+          <section id="sushi">
+            <h2 class="category-heading">Sushi</h2>
+
+            <article id="adeptus-temptation" class="recipe-card">
+              <h3>Adeptus' Temptation</h3>
+              <p><strong>Region:</strong> Liyue</p>
+              <p><strong>Effect:</strong> Increases ATK by 260–372 and CRIT Rate by 8–12% for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Ham ×4</li><li>Crab ×3</li><li>Shrimp Meat ×3</li><li>Matsutake ×3</li></ul>
+            </article>
+
+            <article id="radish-and-fish-stew" class="recipe-card">
+              <h3>Radish and Fish Stew</h3>
+              <p><strong>Region:</strong> Inazuma</p>
+              <p><strong>Effect:</strong> Increases all party members' CRIT Rate by 6–12% for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Fish ×2</li><li>Radish ×2</li><li>Salt ×1</li></ul>
+            </article>
+
+            <article id="sangayaki" class="recipe-card">
+              <h3>Sangayaki</h3>
+              <p><strong>Region:</strong> Inazuma</p>
+              <p><strong>Effect:</strong> Decreases sprinting Stamina for all party members by 15–25% for 900s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Fish ×2</li><li>Snapdragon ×2</li><li>Salt ×1</li></ul>
+            </article>
+
+            <article id="surf-turf-and-perch-sushi" class="recipe-card">
+              <h3>Surf, Turf, and Perch</h3>
+              <p><em>(also listed under Chicken and Beef)</em></p>
+              <p><strong>Region:</strong> Natlan</p>
+              <h4>Ingredients</h4>
+              <ul><li>Raw Meat ×2</li><li>Fowl ×2</li><li>Fish ×2</li><li>Grainfruit ×2</li></ul>
+            </article>
+
+            <article id="snowball-blooms-atop-snowfields" class="recipe-card">
+              <h3>Snowball Blooms Atop Snowfields</h3>
+              <p><strong>Region:</strong> Snezhnaya</p>
+              <p><strong>Effect:</strong> Increases the party's ATK by 160–228 for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Snowball Flower ×3</li><li>Fish ×2</li><li>Cheese ×1</li><li>Bird Egg ×1</li></ul>
+            </article>
+
+            <article id="solyanka" class="recipe-card">
+              <h3>Solyanka</h3>
+              <p><strong>Region:</strong> Snezhnaya</p>
+              <p><strong>Effect:</strong> Restores 70–100 Stamina with a 300s cooldown.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Fish ×3</li><li>Cabbage ×3</li><li>Mushroom ×2</li><li>Smetana ×2</li></ul>
+            </article>
+          </section>
+
+          <!-- ===== VEGETARIAN ===== -->
+          <section id="vegetarian">
+            <h2 class="category-heading">Vegetarian &amp; Plant-Based</h2>
+            <p class="category-note">Meat-free dishes. Some contain eggs or dairy.</p>
+
+            <article id="barbatos-ratatouille" class="recipe-card">
+              <h3>Barbatos Ratatouille</h3>
+              <p><strong>Region:</strong> Mondstadt</p>
+              <p><strong>Effect:</strong> Decreases Stamina depleted by gliding and sprinting for all party members by 15–25% for 900s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Carrot ×4</li><li>Potato ×4</li><li>Onion ×4</li></ul>
+            </article>
+
+            <article id="wakatakeni" class="recipe-card">
+              <h3>Wakatakeni</h3>
+              <p><strong>Region:</strong> Inazuma</p>
+              <p><strong>Effect:</strong> Increases the party's DEF by 88–126 for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Bamboo Shoot ×3</li><li>Seagrass ×2</li></ul>
+            </article>
+
+            <article id="five-pickled-treasures" class="recipe-card">
+              <h3>Five Pickled Treasures</h3>
+              <p><strong>Region:</strong> Inazuma</p>
+              <p><strong>Effect:</strong> Restores 70–100 Stamina with a 300s cooldown.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Carrot ×2</li><li>Lavender Melon ×2</li><li>Radish ×2</li><li>Seagrass ×2</li></ul>
+            </article>
+
+            <article id="aaru-mixed-rice" class="recipe-card">
+              <h3>Aaru Mixed Rice</h3>
+              <p><strong>Region:</strong> Sumeru</p>
+              <p><strong>Effect:</strong> Restores 40–60 Stamina with a 300s cooldown.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Rice ×3</li><li>Flour ×2</li><li>Glabrous Beans ×2</li><li>Tomato ×2</li></ul>
+            </article>
+
+            <article id="selva-salad" class="recipe-card">
+              <h3>Selva Salad</h3>
+              <p><strong>Region:</strong> Sumeru</p>
+              <p><strong>Effect:</strong> Decreases sprinting Stamina for all party members by 15–25% for 900s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Zaytun Peach ×2</li><li>Mint ×2</li><li>Sumeru Rose ×2</li></ul>
+            </article>
+
+            <article id="fontinalia-mousse" class="recipe-card">
+              <h3>Fontinalia Mousse</h3>
+              <p><strong>Region:</strong> Fontaine</p>
+              <p><strong>Effect:</strong> Increases ATK by 224–320 and CRIT Rate by 6–10% for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Bird Egg ×3</li><li>Cream ×2</li><li>Jam ×1</li><li>Sugar ×1</li></ul>
+            </article>
+
+            <article id="fontainian-foie-gras" class="recipe-card">
+              <h3>Fontainian Foie Gras</h3>
+              <p><strong>Region:</strong> Fontaine</p>
+              <p><strong>Effect:</strong> Increases the party's DEF by 165–235 for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Flour ×2</li><li>Jam ×1</li><li>Marcotte ×1</li></ul>
+            </article>
+
+            <article id="rainbow-macarons" class="recipe-card">
+              <h3>Rainbow Macarons</h3>
+              <p><strong>Region:</strong> Fontaine</p>
+              <p><strong>Effect:</strong> Decreases climbing and sprinting Stamina by 15–25% for 900s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Bird Egg ×3</li><li>Sugar ×2</li><li>Almond ×2</li><li>Bulle Fruit ×1</li></ul>
+            </article>
+
+            <article id="fruity-trio" class="recipe-card">
+              <h3>Fruity Trio</h3>
+              <p><strong>Region:</strong> Fontaine</p>
+              <p><strong>Effect:</strong> Decreases climbing and sprinting Stamina by 15–25% for 900s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Marcotte ×2</li><li>Bulle Fruit ×1</li><li>Bird Egg ×1</li><li>Jam ×1</li></ul>
+            </article>
+
+            <article id="xocoatl" class="recipe-card">
+              <h3>Xocoatl</h3>
+              <p><strong>Region:</strong> Natlan</p>
+              <p><strong>Effect:</strong> Increases the party's DEF by 165–235 for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Cacahuatl ×3</li><li>Mint ×3</li><li>Milk ×3</li><li>Sugar ×1</li></ul>
+            </article>
+
+            <article id="nod-krai-hot-dog" class="recipe-card">
+              <h3>Nod-Krai Hot Dog</h3>
+              <p><strong>Region:</strong> Nod-Krai</p>
+              <p><strong>Effect:</strong> Increases the party's CRIT Rate by 6–12% for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Flour ×1</li><li>Onion ×1</li><li>Tomato ×1</li><li>Sausage ×1</li></ul>
+            </article>
+
+            <article id="borderland-crispbread" class="recipe-card">
+              <h3>Borderland Crispbread</h3>
+              <p><strong>Region:</strong> Nod-Krai</p>
+              <p><strong>Effect:</strong> Increases the party's DEF by 88–126 for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Rye Flour ×3</li><li>Salt ×2</li><li>Icy Pebble ×2</li></ul>
+            </article>
+
+            <article id="lakkaberry-pie" class="recipe-card">
+              <h3>Lakkaberry Pie</h3>
+              <p><strong>Region:</strong> Nod-Krai</p>
+              <p><strong>Effect:</strong> Restores 70–100 Stamina with a 300s cooldown.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Lakkaberry ×3</li><li>Midsommar Berry ×3</li><li>Rye Flour ×2</li><li>Smetana ×1</li></ul>
+            </article>
+
+            <article id="roulette-special" class="recipe-card">
+              <h3>Roulette Special</h3>
+              <p><strong>Region:</strong> Nod-Krai</p>
+              <p><strong>Effect:</strong> Decreases climbing and sprinting Stamina by 15–25% for 900s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Lakkaberry ×3</li><li>Midsommar Berry ×3</li><li>Nocturnal Blossom ×2</li><li>Mint ×1</li></ul>
+            </article>
+
+            <article id="snowrealm-okroshkas" class="recipe-card">
+              <h3>Snowrealm Okroshkas</h3>
+              <p><strong>Region:</strong> Snezhnaya</p>
+              <p><strong>Effect:</strong> Increases the party's DEF by 165–235 for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Snowball Flower ×3</li><li>Bird Egg ×2</li><li>Ham ×1</li><li>Smetana ×1</li></ul>
+            </article>
+          </section>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="text-center">
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i> Back to top</a>
+  </footer>
+
+  <!-- jQuery + Bootstrap JS (required for the hamburger) -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+</body>
+</html>
