@@ -11,7 +11,6 @@
   <!-- Fonts + icons -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600&family=Inter:wght@400;600&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <!-- Your CSS (must come after Bootstrap) -->
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -33,12 +32,13 @@
         </button>
       </div>
 
-      <!-- Dropdown: xs only, full width, distinct bg. Exactly 3 items. -->
+      <!-- Dropdown: 4 items. -->
       <div class="collapse navbar-collapse visible-xs" id="nav-menu">
         <ul class="nav navbar-nav">
           <li><a href="#chicken">Chicken</a></li>
           <li><a href="#beef">Beef</a></li>
           <li><a href="#sushi">Sushi</a></li>
+	  <li><a href="#vegetarian">Vegetarian</a></li>
         </ul>
       </div>
     </div>
@@ -82,6 +82,7 @@
                 <li><a href="#blazed-meat-stew">Blazed Meat Stew</a></li>
                 <li><a href="#bbq-beef-heart-skewers">BBQ Beef Heart Skewers</a></li>
                 <li><a href="#surf-turf-and-perch-beef">Surf, Turf, and Perch</a></li>
+		<li><a href="#nod-krai-hot-dog">Nod-Krai Hot Dog</a></li>
                 <li><a href="#snezhnaya-shashliks-beef">Snezhnaya Shashliks</a></li>
               </ul>
             </details>
@@ -113,7 +114,6 @@
                 <li><a href="#rainbow-macarons">Rainbow Macarons</a></li>
                 <li><a href="#fruity-trio">Fruity Trio</a></li>
                 <li><a href="#xocoatl">Xocoatl</a></li>
-                <li><a href="#nod-krai-hot-dog">Nod-Krai Hot Dog</a></li>
                 <li><a href="#borderland-crispbread">Borderland Crispbread</a></li>
                 <li><a href="#lakkaberry-pie">Lakkaberry Pie</a></li>
                 <li><a href="#roulette-special">Roulette Special</a></li>
@@ -207,7 +207,7 @@
             <article id="zhongyuan-chop-suey" class="recipe-card">
               <h3>Zhongyuan Chop Suey</h3>
               <p><strong>Region:</strong> Liyue</p>
-              <p><strong>Effect:</strong> Decreases climbing and sprinting Stamina for all party members by 15–25% for 900s.</p>
+              <p><strong>Effect:</strong> Decreases Stamina depleted by climbing and sprinting for all party members by 15–25% for 900s.</p>
               <h4>Ingredients</h4>
               <ul><li>Raw Meat ×3</li><li>Fish ×3</li><li>Flour ×3</li><li>Salt ×2</li></ul>
             </article>
@@ -244,6 +244,14 @@
               <ul><li>Raw Meat ×2</li><li>Fowl ×2</li><li>Fish ×2</li><li>Grainfruit ×2</li></ul>
             </article>
 
+	    <article id="nod-krai-hot-dog" class="recipe-card">
+              <h3>Nod-Krai Hot Dog</h3>
+              <p><strong>Region:</strong> Nod-Krai</p>
+              <p><strong>Effect:</strong> Increases the party's CRIT Rate by 6–12% for 300s.</p>
+              <h4>Ingredients</h4>
+              <ul><li>Flour ×1</li><li>Onion ×1</li><li>Tomato ×1</li><li>Sausage ×1</li></ul>
+            </article>
+
             <article id="snezhnaya-shashliks-beef" class="recipe-card">
               <h3>Snezhnaya Shashliks</h3>
               <p><em>(also listed under Chicken)</em></p>
@@ -276,7 +284,7 @@
             <article id="sangayaki" class="recipe-card">
               <h3>Sangayaki</h3>
               <p><strong>Region:</strong> Inazuma</p>
-              <p><strong>Effect:</strong> Decreases sprinting Stamina for all party members by 15–25% for 900s.</p>
+              <p><strong>Effect:</strong> Decreases Stamina depleted by sprinting for all party members by 15-25% for 900 seconds.</p>
               <h4>Ingredients</h4>
               <ul><li>Fish ×2</li><li>Snapdragon ×2</li><li>Salt ×1</li></ul>
             </article>
@@ -389,14 +397,6 @@
               <p><strong>Effect:</strong> Increases the party's DEF by 165–235 for 300s.</p>
               <h4>Ingredients</h4>
               <ul><li>Cacahuatl ×3</li><li>Mint ×3</li><li>Milk ×3</li><li>Sugar ×1</li></ul>
-            </article>
-
-            <article id="nod-krai-hot-dog" class="recipe-card">
-              <h3>Nod-Krai Hot Dog</h3>
-              <p><strong>Region:</strong> Nod-Krai</p>
-              <p><strong>Effect:</strong> Increases the party's CRIT Rate by 6–12% for 300s.</p>
-              <h4>Ingredients</h4>
-              <ul><li>Flour ×1</li><li>Onion ×1</li><li>Tomato ×1</li><li>Sausage ×1</li></ul>
             </article>
 
             <article id="borderland-crispbread" class="recipe-card">
